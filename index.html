@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+    <h1>TechShop</h1>
+    <p>Магазин электроники</p>
+    <p>Избранное (<span id="favorites-count">0</span>)</p>
+</header>
+<main>
+    <h2>Наши товары</h2>
+
+    <label class="filter-label">
+        <input type="checkbox" id="favorites-only">
+        Только избранное
+    </label>
+
+    <div class="products-grid">
+        <!-- Карточка 1 -->
+        <article class="product-card">
+            <div class="product-image">🎧</div>
+            <h3>Беспроводные наушники</h3>
+            <p>Bluetooth, встроенный микрофон</p>
+            <p class="price">2500 ₽</p>
+            <button type="button" class="favorite-button" aria-label="В избранном" aria-pressed="false">♡</button>
+            <button class="buy" data-name="Наушники">Купить</button>
+            <button class="details" data-details="Гарантия: 24 месяца. Подключение: Bluetooth 5.3.">Подробнее</button>
+            <button class="delivery">Доставка</button>
+            <button class="clear">Очистить</button>
+            <p class="message"></p>
+            <p class="info"></p>
+            <p class="delivery-info"></p>
+        </article>
+
+        <!-- Карточка 2 -->
+        <article class="product-card">
+            <div class="product-image">⌚</div>
+            <h3>Смарт-часы FitPro</h3>
+            <p>Пульсометр, шагомер, влагозащита</p>
+            <p class="price">4200 ₽</p>
+            <button type="button" class="favorite-button" aria-label="В избранном" aria-pressed="false">♡</button>
+            <button class="buy" data-name="Смарт-часы">Купить</button>
+            <button class="details" data-details="Гарантия: 12 месяцев. Экран AMOLED, заряд до 10 дней.">Подробнее</button>
+            <button class="delivery">Доставка</button>
+            <button class="clear">Очистить</button>
+            <p class="message"></p>
+            <p class="info"></p>
+            <p class="delivery-info"></p>
+        </article>
+
+        <!-- Карточка 3 -->
+        <article class="product-card">
+            <div class="product-image">⌨️</div>
+            <h3>Механическая клавиатура</h3>
+            <p>RGB-подсветка, тихие переключатели</p>
+            <p class="price">5900 ₽</p>
+            <button type="button" class="favorite-button" aria-label="В избранном" aria-pressed="false">♡</button>
+            <button class="buy" data-name="Клавиатура">Купить</button>
+            <button class="details" data-details="Гарантия: 24 месяца. Проводная, USB Type-C.">Подробнее</button>
+            <button class="delivery">Доставка</button>
+            <button class="clear">Очистить</button>
+            <p class="message"></p>
+            <p class="info"></p>
+            <p class="delivery-info"></p>
+        </article>
+    </div>
+
+    <p id="favorites-empty" hidden>В избранном пока пусто</p>
+</main>
+</body>
+</html>
